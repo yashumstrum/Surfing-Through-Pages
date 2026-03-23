@@ -16,12 +16,17 @@ CSS
 JavaScript
 
 Guide on Execution:
-Clone the repository
-Open index.html in your browser
+1. Clone the repository
+
+2. Open index.html in your browser
 
 
 Features 
-Search books by name
-Filter books by category/title/alphabets
-Sort books by title /category/ genre/alphabets/date published etc.
-Preview of books.
+
+-Search books by name
+
+-Filter books by category/title/alphabets
+
+-Sort books by title /category/ genre/alphabets/date published etc.
+
+-Preview of books.
