@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookFinder.com</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-top-bar"></div>
+        <div class="header-content">
+            <div class="logo-area">
+                <div class="logo-text"><b>BookFinder</b><span class="dot">.</span>com</div>
+                <div class="logo-badge">Find any book at the best price.</div>
+            </div>
+
+            <div class="search-area">
+                <input type="text" id="searchInput" placeholder="Search by Author, Title or ISBN" onkeypress="handleKeyPress(event)">
+                <button class="search-btn" onclick="searchBooks()">
+                    <svg viewBox="0 0 24 24" fill="none" class="search-icon"><path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </button>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">Buyback</a>
+                <a href="#">Preferences</a>
+                
+                <button class="lang-btn">
+                    <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>
+                    <span>English</span>
+                    <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <p id="loading" style="display:none;">Loading...</p>
+        <div id="results"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
